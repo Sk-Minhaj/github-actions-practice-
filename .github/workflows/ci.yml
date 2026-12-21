@@ -14,3 +14,6 @@ jobs:
         
       - name: Run CI
         run: echo "Running CI pipeline"
+
+      - name: Use secret
+        run: echo "Secret is ${{ secrets.MY_SECRET }}"

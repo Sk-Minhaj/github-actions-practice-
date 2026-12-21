@@ -14,6 +14,9 @@ jobs:
     runs-on: ubuntu-24.04
     # that ephermal containes will have steps to execute, hence name those steps and use run
     steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
       - name: Say Hello to everyone
         run: |
           echo "Hello Doston"

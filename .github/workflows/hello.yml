@@ -1,5 +1,5 @@
 # Workflow [no indentation required for naming the workflow]
-name : Hello
+name: Hello
 
 # on tells when the workflow should run [Give indentation by tab]
 on:
@@ -15,4 +15,9 @@ jobs:
     # that ephermal containes will have steps to execute, hence name those steps and use run
     steps:
       - name: Say Hello to everyone
-        run: echo "Hello Doston"
+        run: |
+          echo "Hello Doston"
+          whoami
+          pwd
+          date
+          ls

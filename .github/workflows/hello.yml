@@ -11,7 +11,7 @@ jobs:
   # 1st job give indentation
   say-hello:
     # creates an Ephermal container with Ubuntu running
-    runs-on: ubuntul-latest
+    runs-on: ubuntu-24.04
     # that ephermal containes will have steps to execute, hence name those steps and use run
     steps:
       - name: Say Hello to everyone

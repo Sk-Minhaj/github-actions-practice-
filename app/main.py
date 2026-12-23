@@ -1,5 +1,7 @@
 from fastapi import FastAPI
 
+# This is a fast api app
+
 app = FastAPI()
 
 @app.get("/")

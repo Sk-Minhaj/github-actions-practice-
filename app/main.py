@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-# This is a fast api app code
+# This is a fast api app code 
 
 app = FastAPI()
 

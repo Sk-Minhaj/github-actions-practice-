@@ -1,0 +1,22 @@
+# The work of the linter is whenever someone changes the python code ,
+# The Linter will check if the syntax, format, indentation (Linting) is correct or not
+
+name: Auto Linter
+
+on:
+  push:
+    branches:
+      - main
+    paths: "**/*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-24.04
+    steps:
+     # This step will automatically clone the code of the current branch into the runner
+      - name: Checkout/Clone the code
+        uses: actions/checkout@v7
+
+     # This step will install Ruff (Linter/Linting tool) whic will check the changes in the code
+      - name: Install Ruff
+        run: pip install ruff

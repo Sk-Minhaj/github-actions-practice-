@@ -17,6 +17,10 @@ jobs:
       - name: Checkout/Clone the code
         uses: actions/checkout@v7
 
-     # This step will install Ruff (Linter/Linting tool) whic will check the changes in the code
+     # This step will install Ruff (Linter/Linting tool)
       - name: Install Ruff
         run: pip install ruff
+
+     # This step will run the Linter (Ruff) and check the changes in code 
+      - name: Run Ruff
+        run: Ruff check app

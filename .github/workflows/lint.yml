@@ -22,5 +22,5 @@ jobs:
         run: pip install ruff
 
      # This step will run the Linter (Ruff) and check the changes in code 
-      - name: Run Ruff
-        run: Ruff check .
+      - name: Run ruff
+        run: ruff check .

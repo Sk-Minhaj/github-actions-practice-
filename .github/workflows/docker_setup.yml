@@ -1,0 +1,23 @@
+name: Docker-Ci
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  docker-build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout/Clone Repository
+        uses: actions/checkout@v7
+
+      - name: Build docker image
+        run: docker build -t devops-app ./app
+
+      - name: Run docker container
+        run: docker run -d -p 7000:8000 --name devops-app devops-app
+
+      - name: Test the container
+        run: |
+          sleep 5
+          curl -f http://localhost:7000/health

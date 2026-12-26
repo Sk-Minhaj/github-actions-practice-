@@ -1,11 +1,11 @@
 name: ECR build and Push
 
 on:
- # push:
-  #  branches: ["main"]
-   # paths:
-    #  - "app/Dockerfile"
-     # - "app/requirements.txt"
+  push:
+    branches: ["main"]
+    paths:
+      - "app/Dockerfile"
+      - "app/requirements.txt"
   workflow_dispatch:
 
 env:
